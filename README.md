@@ -86,9 +86,41 @@ When I’m not at work, I’m usually:
 
 
 ### 🌟 Featured Projects
-<p align="left">
-    I don't Shit Publicly
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://um00.github.io/Live-Satellite-Tracker/">
+<img src="https://raw.githubusercontent.com/UM00/Live-Satellite-Tracker/master/docs/images/hero.jpg" alt="Live Satellite Tracker: the ISS, Starlink and a sky chart over a 3D Earth" width="100%"/>
+</a>
+<h3>🛰️ Live Satellite Tracker</h3>
+<p>The ISS, Hubble and 11,000 Starlinks on a 3D globe, where they are right now. It predicts the passes you can see from where you are, finds ISS crossings of the Sun and Moon, and shows near misses in orbit and the debris clouds left by past collisions.</p>
+<p>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/SGP4-CelesTrak-2b5ea8"/>
 </p>
+<a href="https://um00.github.io/Live-Satellite-Tracker/"><b>▶ Try it live</b></a> ·
+<a href="https://github.com/UM00/Live-Satellite-Tracker">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://um00.github.io/Solar_System_Simulator/">
+<img src="https://raw.githubusercontent.com/UM00/Solar_System_Simulator/master/docs/images/overview.jpg" alt="Solar System Simulator: the inner planets and the asteroid belt" width="100%"/>
+</a>
+<h3>🪐 Solar System Simulator</h3>
+<p>A real-data simulation of the Solar System, driven by Newton's gravity. It starts from NASA/JPL's measured positions, and is checked against them: after a simulated year, Earth lands within about 100 km of where it really was. It also has a mission planner, eclipses, other stars' planets and a 3D view you can fly through.</p>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white"/>
+</p>
+<a href="https://um00.github.io/Solar_System_Simulator/"><b>▶ Try it live</b></a> ·
+<a href="https://github.com/UM00/Solar_System_Simulator">Code</a>
+</td>
+</tr>
+</table>
 
 
 ---
